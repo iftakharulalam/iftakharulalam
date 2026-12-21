@@ -15,14 +15,10 @@ React · Next.js · TypeScript · Node.js — based in Dhaka, Bangladesh
 
 ## 🚀 Currently Building
 
-### Uniquetool POS
-
 A point-of-sale system designed for small retail shops — simple, fast, and built for everyday shop operations.
 
 | Building | Focus | Status |
 |---|---|---|
-| **Uniquetool POS** | Retail point-of-sale software | In development |
-| **@iftakhar/ui** | Reusable React UI components | Open source |
 | **E-commerce platforms** | Stores, marketplaces & admin dashboards | Client & employer work |
 
 ## ⭐ Featured Projects
