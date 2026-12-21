@@ -1,21 +1,62 @@
-# Hi, I'm Iftakharul Alam 👋
+<div align="center">
 
-Full-Stack Developer from Dhaka, Bangladesh, building fast, accessible
-web applications with React, Next.js, TypeScript, and Node.js.
+# Iftakharul Alam
 
-## What I build
-- E-commerce platforms and admin dashboards
-- POS and business management software
-- Marketplaces and B2B sourcing tools
-- Reusable UI components — including my own @iftakhar/ui React library
+### Full-Stack Developer building business software for small shops
 
-## Tech stack
-React · Next.js · TypeScript · Tailwind CSS · Node.js · Express · MySQL · Git
+React · Next.js · TypeScript · Node.js — based in Dhaka, Bangladesh
 
-## Currently
-- Web Developer at Next Lab
-- Building Uniquetool POS for small retail shops
+[![Portfolio](https://img.shields.io/badge/Portfolio-iftakharulalam.com-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://iftakharulalam.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/iftakharulalam)
 
-## Connect
-- Portfolio: https://iftakharulalam.com
-- LinkedIn: https://www.linkedin.com/in/iftakharulalam
+</div>
+
+---
+
+## 🚀 Currently Building
+
+### Uniquetool POS
+
+A point-of-sale system designed for small retail shops — simple, fast, and built for everyday shop operations.
+
+| Building | Focus | Status |
+|---|---|---|
+| **Uniquetool POS** | Retail point-of-sale software | In development |
+| **@iftakhar/ui** | Reusable React UI components | Open source |
+| **E-commerce platforms** | Stores, marketplaces & admin dashboards | Client & employer work |
+
+## 🛠️ What I Build
+
+| Area | What it means |
+|---|---|
+| 🛒 E-commerce | Online stores with product, cart, checkout & admin tools |
+| 🧾 POS software | Tools that help small shops run daily sales smoothly |
+| 🏪 Marketplaces | B2B sourcing and used-product marketplace experiences |
+| 🎨 UI libraries | Reusable components for faster, consistent product development |
+
+## 💻 Tech Stack
+
+<div align="center">
+
+![Tech stack](https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,nodejs,express,mysql,git,github,figma)
+
+**React · Next.js · TypeScript · Tailwind CSS · Node.js · Express · MySQL · Git**
+
+</div>
+
+## 👨‍💻 About
+
+Web Developer at **Next Lab** in Dhaka, Bangladesh. I like turning real business problems — especially for small shops — into fast, accessible, and easy-to-use web software.
+
+## 🤝 Connect
+
+- 🌐 Portfolio: [iftakharulalam.com](https://iftakharulalam.com)
+- 💼 LinkedIn: [linkedin.com/in/iftakharulalam](https://www.linkedin.com/in/iftakharulalam)
+
+---
+
+<div align="center">
+
+*Building useful software, one product at a time.*
+
+</div>
