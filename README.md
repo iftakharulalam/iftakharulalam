@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Iftakharul Alam 👋
 
-<!--
-**iftakharul-agl/iftakharul-agl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-Stack Developer from Dhaka, Bangladesh, building fast, accessible
+web applications with React, Next.js, TypeScript, and Node.js.
 
-Here are some ideas to get you started:
+## What I build
+- E-commerce platforms and admin dashboards
+- POS and business management software
+- Marketplaces and B2B sourcing tools
+- Reusable UI components — including my own @iftakhar/ui React library
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech stack
+React · Next.js · TypeScript · Tailwind CSS · Node.js · Express · MySQL · Git
+
+## Currently
+- Web Developer at Next Lab
+- Building Uniquetool POS for small retail shops
+
+## Connect
+- Portfolio: https://iftakharulalam.com
+- LinkedIn: https://www.linkedin.com/in/iftakharulalam
