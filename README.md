@@ -29,10 +29,22 @@ A point-of-sale system designed for small retail shops — simple, fast, and bui
 
 | Project | What it is | Stack |
 |---|---|---|
-| 🛒 **Apple Gadgets Storefront** | Production e-commerce storefront with PC Builder, product compare, checkout, order tracking, and invoice/warranty features | Next.js · React · TypeScript · Tailwind CSS |
 | 📊 **Price Analyzer** | Internal competitor price-monitoring tool with dashboard, browser extension, scheduled crawls, and exports | Node.js · SQLite · JavaScript |
 | 💰 **Khoroch Hishab — Expense Tracker** | Local-first personal finance PWA with dashboard, categories, savings tracking, CSV import/export, and optional sync | TanStack Start · React · Dexie/IndexedDB · Hono · Drizzle · MySQL |
 | 🌐 **[Portfolio](https://iftakharulalam.com)** | My portfolio site with projects, experience, and contact details | Next.js · TypeScript · Tailwind CSS |
+
+## 🤝 Team Projects at Next Lab
+
+Production platforms I build and maintain with my team:
+
+| Project | What it is | Stack |
+|---|---|---|
+| 🛒 **Apple Gadgets** | E-commerce storefront and admin platform for a Bangladeshi gadget retailer — PC Builder, product compare, checkout, orders, coupons, and used-device flows | Next.js · React · TypeScript · Tailwind CSS |
+| 🧾 **Retail ERP / POS System** | Internal sales, purchase, inventory, supplier, warranty, and service management software | React · TypeScript · Vite · Tailwind CSS |
+| 💻 **Vertech** | Online store and admin dashboard | Next.js · React · TypeScript · Tailwind CSS |
+| 🔌 **Electronics Bangladesh** | E-commerce storefront and admin with EMI and installation flows | Next.js · React · TypeScript · Tailwind CSS |
+| 📱 **ReCell** | Storefront and admin for used and refurbished smartphones | Next.js · React · TypeScript · Tailwind CSS |
+| 🏪 **AG Mart & AG Care** | Contributed to the AG Mart storefront/admin and the AG Care device service-booking frontend | Next.js · React · TypeScript |
 
 ## 🛠️ What I Build
 
