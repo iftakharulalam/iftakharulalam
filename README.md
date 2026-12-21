@@ -25,6 +25,15 @@ A point-of-sale system designed for small retail shops — simple, fast, and bui
 | **@iftakhar/ui** | Reusable React UI components | Open source |
 | **E-commerce platforms** | Stores, marketplaces & admin dashboards | Client & employer work |
 
+## ⭐ Featured Projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| 🛒 **Apple Gadgets Storefront** | Production e-commerce storefront with PC Builder, product compare, checkout, order tracking, and invoice/warranty features | Next.js · React · TypeScript · Tailwind CSS |
+| 📊 **Price Analyzer** | Internal competitor price-monitoring tool with dashboard, browser extension, scheduled crawls, and exports | Node.js · SQLite · JavaScript |
+| 💰 **Khoroch Hishab — Expense Tracker** | Local-first personal finance PWA with dashboard, categories, savings tracking, CSV import/export, and optional sync | TanStack Start · React · Dexie/IndexedDB · Hono · Drizzle · MySQL |
+| 🌐 **[Portfolio](https://iftakharulalam.com)** | My portfolio site with projects, experience, and contact details | Next.js · TypeScript · Tailwind CSS |
+
 ## 🛠️ What I Build
 
 | Area | What it means |
