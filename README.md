@@ -31,8 +31,8 @@ A point-of-sale system designed for small retail shops — simple, fast, and bui
 
 ## 📦 Open Source
 
-- [@iftakhar/ui](https://github.com/iftakharul-agl/iftakhar-ui) — Modern React UI component library built with Radix UI, Tailwind CSS and TypeScript, published on npm. Docs: https://iftakhar-ui-doc.vercel.app
-- [iftakhar-editor](https://github.com/iftakharul-agl/iftakhar-editor) — Modern, feature-rich text editor built with React, TypeScript and Tailwind CSS.
+- [@iftakhar/ui](https://github.com/iftakharulalam/iftakhar-ui) — Modern React UI component library built with Radix UI, Tailwind CSS and TypeScript, published on npm. Docs: https://iftakhar-ui-doc.vercel.app
+- [iftakhar-editor](https://github.com/iftakharulalam/iftakhar-editor) — Modern, feature-rich text editor built with React, TypeScript and Tailwind CSS.
 
 ## 🤝 Team Projects at Next Lab
 
