@@ -29,6 +29,11 @@ A point-of-sale system designed for small retail shops — simple, fast, and bui
 | 💰 **Khoroch Hishab — Expense Tracker** | Local-first personal finance PWA with dashboard, categories, savings tracking, CSV import/export, and optional sync | TanStack Start · React · Dexie/IndexedDB · Hono · Drizzle · MySQL |
 | 🌐 **[Portfolio](https://iftakharulalam.com)** | My portfolio site with projects, experience, and contact details | Next.js · TypeScript · Tailwind CSS |
 
+## 📦 Open Source
+
+- [@iftakhar/ui](https://github.com/iftakharul-agl/iftakhar-ui) — Modern React UI component library built with Radix UI, Tailwind CSS and TypeScript, published on npm. Docs: https://iftakhar-ui-doc.vercel.app
+- [iftakhar-editor](https://github.com/iftakharul-agl/iftakhar-editor) — Modern, feature-rich text editor built with React, TypeScript and Tailwind CSS.
+
 ## 🤝 Team Projects at Next Lab
 
 Production platforms I build and maintain with my team:
