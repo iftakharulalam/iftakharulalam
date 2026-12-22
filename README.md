@@ -7,7 +7,7 @@
 React · Next.js · TypeScript · Node.js — based in Dhaka, Bangladesh
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-iftakharulalam.com-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://iftakharulalam.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/iftakharulalam)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/iftakharul-alam)
 
 </div>
 
@@ -73,7 +73,7 @@ Web Developer at **Next Lab** in Dhaka, Bangladesh. I like turning real business
 ## 🤝 Connect
 
 - 🌐 Portfolio: [iftakharulalam.com](https://iftakharulalam.com)
-- 💼 LinkedIn: [linkedin.com/in/iftakharulalam](https://www.linkedin.com/in/iftakharulalam)
+- 💼 LinkedIn: [linkedin.com/in/iftakharul-alam](https://www.linkedin.com/in/iftakharul-alam)
 
 ---
 
